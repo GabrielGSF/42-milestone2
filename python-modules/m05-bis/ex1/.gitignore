@@ -1,0 +1,6 @@
+# Real secrets live here: never commit it
+.env
+
+# Python leftovers
+__pycache__/
+*.pyc
