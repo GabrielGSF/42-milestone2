@@ -1,6 +1,4 @@
-from ex3 import TransformCreatureFactory
-from ex3.capability import TransformCapability
-from ex3.creature import Creature
+from ex3 import Creature, TransformCapability, TransformCreatureFactory
 
 
 def test_transform(label: str, creature: Creature) -> None:
@@ -19,7 +17,7 @@ def main() -> None:
     print("Testing Creature with transform capability")
     factory = TransformCreatureFactory()
     test_transform("base", factory.create_base())
-    test_transform("evolved", factory.create_base())
+    test_transform("evolved", factory.create_evolved())
 
 
 if __name__ == "__main__":
